@@ -108,3 +108,9 @@ Examples:
 - `queries.sql` - contains the queries
 - `seed.sql` - contains the insert statements
 - `schema.sql` - contains the create statements/schema
+
+## Connecting FastAPI to the Database
+- SQLAlchemy – Communicates with PostgreSQL using Python.
+    - `Mapped` library provides type information to SQLAlchemy.
+- ORM (Object Relational Mapping) – Represents database tables as Python classes.
+- Database sessions – Manage interactions and transactions with the database.
