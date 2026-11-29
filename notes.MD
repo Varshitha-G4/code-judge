@@ -102,4 +102,9 @@ Examples:
 **Remember:**
 - Pydantic validates the structure and constraints of incoming requests.
 
+# Day 3 – FastAPI Concepts & Validation
 
+## Setting up PostgreSQL and the schema
+- `queries.sql` - contains the queries
+- `seed.sql` - contains the insert statements
+- `schema.sql` - contains the create statements/schema
