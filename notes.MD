@@ -114,3 +114,8 @@ Examples:
     - `Mapped` library provides type information to SQLAlchemy.
 - ORM (Object Relational Mapping) – Represents database tables as Python classes.
 - Database sessions – Manage interactions and transactions with the database.
+
+# Day 4 – Alembic 
+- Alembic is used for data migrations. 
+- Data maigrations is the version control for databases i.e, it tracks all the changes made to the database
+- It is an official migration tool for SQLAlchemy
